@@ -4,7 +4,7 @@
 
 Name:           bookos-teclas
 Version:        0.1.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Remapeo de teclas de BookOS con GPUI
 License:        LicenseRef-BookOS
 # wgpu abre Vulkan en tiempo de ejecución y el generador no lo ve.
